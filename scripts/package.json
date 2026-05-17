@@ -1,0 +1,13 @@
+{
+  "name": "figma-app-builder-scripts",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Auxiliary scripts for the figma-app-builder Claude Code skill",
+  "scripts": {
+    "diff": "node pixelmatch-diff.js"
+  },
+  "devDependencies": {
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0"
+  }
+}
